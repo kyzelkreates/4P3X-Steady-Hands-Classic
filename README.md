@@ -91,3 +91,16 @@ The regression badge shows the most recent manual run on main. Automated tests c
 ## Licence
 
 Steady Hands™ Classic Edition is a Kyzel Kreates™ and 4P3X AI™ project. Original code and game content use the [MIT licence](LICENSE). Trademarks are reserved. The renderer and fonts retain their [third-party notices](THIRD_PARTY_NOTICES.md).
+
+
+## Community milestones
+
+Our first two external contributions came from [Song-d-s](https://github.com/Song-d-s), who [documented the first lift using only a keyboard](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/pull/3), and [Sinan2114](https://github.com/Sinan2114), who [added a build test for Lantern Harbour](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/pull/6). Thank you both for making Classic easier to play and maintain.
+
+## The Weekly Ten
+
+Every Tuesday at 00:00 UTC, use that Tuesday’s daily board for the next seven days. Everyone plays the same Standard solo board. Count clean lifts before your first buzz, up to ten. Practise as often as you like and compare your best streak with a friend. No sign-up or public score required.
+
+[29 Dec 2026](https://kyzelkreates.github.io/4P3X-Steady-Hands-Classic/#daily=2026-12-29) · [5 Jan 2027](https://kyzelkreates.github.io/4P3X-Steady-Hands-Classic/#daily=2027-01-05) · [12 Jan](https://kyzelkreates.github.io/4P3X-Steady-Hands-Classic/#daily=2027-01-12) · [19 Jan](https://kyzelkreates.github.io/4P3X-Steady-Hands-Classic/#daily=2027-01-19) · [26 Jan](https://kyzelkreates.github.io/4P3X-Steady-Hands-Classic/#daily=2027-01-26)
+
+For later weeks, replace the date at the end of a link with Tuesday’s date in YYYY-MM-DD format. Share the dated link with your streak so latecomers can try the same board.
