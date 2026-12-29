@@ -266,6 +266,14 @@ class PackageTests(TemporaryOutputs):
 
 
 class WorldTests(TemporaryOutputs):
+    def test_lantern_harbour_showcase(self):
+        pack = load_pack(ROOT / "docs" / "lantern-harbour.json")
+        self.assertEqual(list(pack), ["42"])
+        characters = pack["42"]["characters"]
+        self.assertEqual(len(characters), 10)
+        for character in characters:
+            self.assertEqual(len(character["parts"]), 10, character["name"])
+
     def test_readme_commands_and_no_clobber(self):
         self.cli("tools/worlds.py", "template", self.pack, "--slot", "042", success=False)
         self.assertFalse(self.pack.exists())
