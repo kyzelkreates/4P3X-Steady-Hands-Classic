@@ -15,9 +15,19 @@
 
 **Can you clear ten pieces without a buzz?** Start with Pip in the Games Room. Guide the tweezers inside the rim, grip the gold pin and lift. A buzz costs up to 25 points and ends your turn. Play solo or pass the device to a friend.
 
-**[Play now](https://kyzelkreates.github.io/4P3X-Steady-Hands-Classic/)** · [Download HTML](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/releases/download/v2.1.1/SteadyHands-2.1.1.html) · [Player ZIP](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/releases/download/v2.1.1/SteadyHands-2.1.1.zip) · [Source ZIP](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/releases/download/v2.1.1/SteadyHands-2.1.1-Source.zip) · [v2.1.1 beta](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/releases/tag/v2.1.1)
+## Pick your version
+
+| To do this | Start here |
+| --- | --- |
+| Play a round now | [Open the browser game](https://kyzelkreates.github.io/4P3X-Steady-Hands-Classic/) or [join today's board](https://kyzelkreates.github.io/4P3X-Steady-Hands-Classic/#daily). |
+| Restart offline | [Get the v2.1.1 player HTML or ZIP](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/releases/tag/v2.1.1). Extract the ZIP first and open the HTML in a browser. |
+| Test on Android | [Signed Android beta](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/releases/tag/v2.1.1-android.1). The game file ends in `.apk`. The source ZIP and certificate are for developers. |
+
+The browser, downloaded HTML and Android app can keep different saves. [Back up your progress](#play-offline) before switching. An import replaces existing progress.
 
 ## Can you beat the buzz?
+
+Count clean lifts before your first buzz. Try for ten, then invite a friend to the same board. [Open the daily QR card](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/blob/main/docs/Classic-daily.png) or [play the Weekly Ten](#the-weekly-ten).
 
 [**Try today's challenge**](https://kyzelkreates.github.io/4P3X-Steady-Hands-Classic/#daily) · [**Open Challenges**](https://kyzelkreates.github.io/4P3X-Steady-Hands-Classic/#challenges)
 
@@ -30,6 +40,8 @@
 Classic saves and exports keep their existing format. Community starters and up to 60 recent challenge boards save separately in your browser. Opening a challenge never replaces a Classic board. No server receives your progress.
 
 ## Your first lift
+
+[Watch a first lift in 21 seconds](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/blob/main/docs/Steady-Hands-Classic-Web-21s.mp4). The clip shows a scripted mobile browser preview. Pip scores 100 points for Tick-tock, then saves a scorecard.
 
 1. Pick **World 001**, choose **Pip** and select **Tick-tock**.
 2. Drag the board or use the pad. Centre the tips inside the rim, then tap **Lower**.
@@ -45,6 +57,8 @@ Classic saves and exports keep their existing format. Community starters and up 
 [Still image of the board](docs/board.png) · [Title screen](docs/title.png) · [Community roadmap](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/blob/main/docs/ROADMAP.md) · [World showcase](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/blob/main/docs/SHOWCASE.md)
 
 ## Play offline
+
+[Download HTML](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/releases/download/v2.1.1/SteadyHands-2.1.1.html) · [Player ZIP](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/releases/download/v2.1.1/SteadyHands-2.1.1.zip) · [Source ZIP](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/releases/download/v2.1.1/SteadyHands-2.1.1-Source.zip) · [v2.1.1 beta](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/releases/tag/v2.1.1)
 
 The play link needs a connection to load. For an offline restart, download the HTML and open it in a current browser. If your phone only shows a preview, extract the player ZIP in Files and open the HTML from Downloads. No account, installation or game server is needed.
 
@@ -79,6 +93,8 @@ Slot 42 replaces World 43. Slots are zero-based. Slot zero is reserved for the t
 Try [Lantern Harbour](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/blob/main/docs/SHOWCASE.md), our example pack for World 043. The [showcase](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/blob/main/docs/SHOWCASE.md#community-submissions) explains how to submit an original world and choose a public credit.
 
 ## Help test the beta
+
+What told you that the tweezers had caught the pin? Could you find Pause at the top left and resume?
 
 - **Playtesters** can follow the [device guide](docs/TESTING.md#device-checks) and [report an issue](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/issues/new/choose). Include the version, browser, world, input and steps. Keep personal saves out of reports.
 - **First-time contributors** can pick a [good first issue](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22) or improve a control explanation.
