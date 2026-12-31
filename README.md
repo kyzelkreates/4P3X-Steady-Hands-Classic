@@ -120,3 +120,17 @@ Every Tuesday at 00:00 UTC, use that Tuesday’s daily board for the next seven 
 [29 Dec 2026](https://kyzelkreates.github.io/4P3X-Steady-Hands-Classic/#daily=2026-12-29) · [5 Jan 2027](https://kyzelkreates.github.io/4P3X-Steady-Hands-Classic/#daily=2027-01-05) · [12 Jan](https://kyzelkreates.github.io/4P3X-Steady-Hands-Classic/#daily=2027-01-12) · [19 Jan](https://kyzelkreates.github.io/4P3X-Steady-Hands-Classic/#daily=2027-01-19) · [26 Jan](https://kyzelkreates.github.io/4P3X-Steady-Hands-Classic/#daily=2027-01-26)
 
 For later weeks, replace the date at the end of a link with Tuesday’s date in YYYY-MM-DD format. Share the dated link with your streak so latecomers can try the same board.
+
+
+## Studio and business enquiries
+
+**Kyzel Kreates™ | 4P3X AI™**
+
+- Studio: [kyzelkreates.co.uk](https://kyzelkreates.co.uk)
+- AI & research: [4p3x.uk](https://4p3x.uk)
+- Games: [4p3xverse.co.uk](https://4p3xverse.co.uk)
+- SafeSpark: [4p3xsafespark.co.uk](https://4p3xsafespark.co.uk)
+- Business email: [contact@kyzelkreates.co.uk](mailto:contact@kyzelkreates.co.uk)
+- Mobile: +44 7513 621668
+
+For project bugs and technical feedback, please use the repository's existing issue or discussion channels. Do not include private files or credentials in public reports.
