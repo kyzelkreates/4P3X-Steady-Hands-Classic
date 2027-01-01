@@ -134,3 +134,10 @@ For later weeks, replace the date at the end of a link with Tuesday’s date in 
 - Mobile: +44 7513 621668
 
 For project bugs and technical feedback, please use the repository's existing issue or discussion channels. Do not include private files or credentials in public reports.
+
+
+## More from Kyzel Kreates™
+
+More from Kyzel Kreates™ — if you enjoy testing small-screen controls, help us check these free offline tools on your phone.
+
+[4P3X Bridge™](https://github.com/kyzelkreates/4P3X-Bridge/issues/1) · [4P3X IntentBench™](https://github.com/kyzelkreates/4P3X-IntentBench/issues/1) · [4P3X IntentCore™](https://github.com/kyzelkreates/4P3X-IntentCore/issues/1)
