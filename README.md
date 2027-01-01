@@ -141,3 +141,5 @@ For project bugs and technical feedback, please use the repository's existing is
 More from Kyzel Kreates™ — if you enjoy testing small-screen controls, help us check these free offline tools on your phone.
 
 [4P3X Bridge™](https://github.com/kyzelkreates/4P3X-Bridge/issues/1) · [4P3X IntentBench™](https://github.com/kyzelkreates/4P3X-IntentBench/issues/1) · [4P3X IntentCore™](https://github.com/kyzelkreates/4P3X-IntentCore/issues/1)
+
+[Try ChemQuest™ Community Edition](https://kyzelkreates.github.io/4P3X-ChemQuest/) · Swap steady hands for molecular shapes. Turn water and carbon dioxide in lesson 11. [Help test the beta](https://github.com/kyzelkreates/4P3X-ChemQuest#help-test-the-beta).
